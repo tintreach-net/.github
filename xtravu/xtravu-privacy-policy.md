@@ -6,9 +6,9 @@ tintreach.net ("we," "our," or "us") operates the **Xtravu** mobile application 
 
 ### 1. Information Collection and Use
 **Xtravu is a fully offline utility application.** 
-* **Personal Data:** We do not collect, request, store, or share any personally identifiable information (such as your name, email address, phone number, or physical characteristics).
+* **Personal Data:** We do not collect, request, store, or share any personally identifiable information (such as your name, email address, phone number). Optionally, age and gender may be stored locally on your device for age-grade calculation purposes only.
 * **Usage and Calculation Data:** Any data or metrics you input into the App's calculators, predictors, or converters are processed strictly in real-time on your device. This data is never transmitted to external servers, nor is it stored permanently on your device.
-* **App Settings:** The App stores simple user configuration preferences (such as your preferred unit system—Metric or Imperial) locally on your device using Android Jetpack DataStore. This preference data remains entirely on your device and is used solely to provide a personalized user experience.
+* **App Settings:** The App stores simple user configuration preferences (such as your preferred unit system—Metric or Imperial) locally on your device. This preference data remains entirely on your device and is used solely to provide a personalized user experience.
 
 ### 2. Device Permissions
 The App does not require or request any sensitive device permissions, including but not limited to:
